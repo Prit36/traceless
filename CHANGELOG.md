@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.7 - 2026-12-02
+
+- Update MyGO from v0.9.2 to v0.11.1 and refresh bundled Go dependencies (`golang.org/x/net`, `klauspost/compress`, `ulikunitz/xz`) and third-party notices.
+
 ## 0.0.6 - 2026-11-17
 
 - Keep MyGo's default menu appearance and behavior without overrides or dependency patches.
